@@ -1,0 +1,6 @@
+Dashboard de gestión de proyectos
+Diego Mauricio Varela López
+
+Abrir index.html en un navegador. Los cambios se guardan en ese navegador. Guardar copia descarga un JSON que se puede abrir de nuevo.
+
+Para GitHub Pages: colocar index.html, estilos.css, app.js y .nojekyll en la raíz del repositorio; en Settings > Pages elegir Deploy from a branch, rama main, carpeta /(root).
